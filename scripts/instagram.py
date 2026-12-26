@@ -6,7 +6,7 @@ Instagram's API cannot schedule, so this job waits on the runner and publishes a
   URL needed), wait until Instagram has processed it; at the slot: media_publish.
 
 MODE=check    find the Instagram account linked to the Page, post nothing
-MODE=slots    handle every video whose slot is between 3 h ago and ~5 h 45 min ahead (sorted by slot)
+MODE=slots    handle every video whose slot is between 12 h ago and ~5 h 45 min ahead (sorted by slot)
 MODE=now      publish EPISODE immediately (owner-requested test)
 
 Auth = the same FB_PAGE_TOKEN (system user) -> Page token + appsecret_proof as Facebook. Results: state:ig.json.
@@ -21,7 +21,7 @@ from publish import fb_auth
 PL = CFG["platforms"]
 AHEAD = timedelta(hours=5, minutes=45)    # job limit is 6 h
 PREP = timedelta(minutes=20)              # upload/processing lead before the slot
-LATE = timedelta(hours=3)                 # still post if the slot was missed by less than this
+LATE = timedelta(hours=12)                # still post if the slot was missed by less than this (same as publish retry)
 
 
 def ig_account():

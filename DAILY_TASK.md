@@ -25,6 +25,10 @@ before (same format, voice, length, story style, platforms). **From 3 Jan 2027 i
 outside these slots. All times are Bangladesh time.
 This replaces "two Shorts a day, 12:30 and 19:30" wherever it appears below.
 
+**Every video on every platform (owner, 27 Dec 2026).** YouTube, Facebook, Instagram, TikTok, LinkedIn and X, without exception.
+A run is not finished until `status` shows all five scheduled platforms in `posted` (Instagram follows at the slot). Something missing →
+`publish retry`, then name it at the top of the report. publish.yml (retry) and ig.yml (slots) also run by themselves every 2 hours.
+
 **Better graphics (owner, 27 Dec 2026: smoother, more realistic).**
 - Right after `new_project.sh … --916` run `bash tools/cinema/apply.sh $P <pfx>` (same prefix). It lights every flat colour,
   smooths all `popIn`/`slideIn`/`pulse` entrances and adds depth. Put `data-flat` on a shape that must keep its exact flat colour
