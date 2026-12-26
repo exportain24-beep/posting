@@ -566,6 +566,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-26T17:19:28.756248+00:00"
+  },
+  "115-few-regular-buyers": {
+   "script": "115",
+   "slot": "2026-12-27T12:30:00+06:00",
+   "done": {
+    "youtube": "_A62UZuTYG4",
+    "facebook": "1171764435832708",
+    "tiktok": "6b3015442b0a871074676fea",
+    "linkedin": "6b3015452b0a871074676feb",
+    "twitter": "6b301545b240e18b871482a5"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-26T19:27:43.913184+00:00"
   }
  }
 }
