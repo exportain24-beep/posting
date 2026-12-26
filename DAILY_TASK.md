@@ -39,6 +39,10 @@ A run is not finished until `status` shows all five scheduled platforms in `post
 - People and products are big (a person at least 600 px tall, a product at least 350 px) and stand on the ground with a contact shadow.
 - Movement follows real weight: things arrive fast and settle slowly, heavy things (container, truck, ship) move slower than light ones,
   background layers move less than the foreground (parallax). Nothing starts or stops abruptly.
+- **Picture = voice (27 Dec 2026).** With the cinema pass a `popG`/`slideG` card is now invisible until its spoken key (no more grey
+  "ghost" cards) and scenes push each other out instead of fading through each other. So the place itself must fill the frame from the
+  scene's first moment: draw setting, ground, person and main product **without** a reveal, and use reveals only for what the voice adds
+  (numbers, documents, ticks). Never a scene that starts as one small card on an empty background; the hook text stands by 0.3 s.
 
 ## Owner's order — 13 Nov 2026 (wins over everything below it)
 1. **No Facebook photo cards any more.** Do not write `cards.json`, do not run `tools/cards.py`, no
