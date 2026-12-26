@@ -149,10 +149,16 @@ def pending_media(md):
     return out
 
 
+def slots_on(date):
+    """Slots of one Bangladesh date: slots_local, or the newest slots_from entry whose start date has come."""
+    starts = [k for k in CFG.get("slots_from", {}) if k <= date.isoformat()]
+    return CFG["slots_from"][max(starts)] if starts else CFG["slots_local"]
+
+
 def free_slots(taken, now):
     res, day = [], now.astimezone(TZ).date()
     for d in range(0, CFG["plan_ahead_hours"] // 24 + 2):
-        for hm in CFG["slots_local"]:
+        for hm in slots_on(day + timedelta(days=d)):
             h, m = map(int, hm.split(":"))
             s = datetime(day.year, day.month, day.day, h, m, tzinfo=TZ) + timedelta(days=d)
             if now + timedelta(minutes=CFG["min_lead_minutes"]) <= s <= now + timedelta(hours=CFG["plan_ahead_hours"]) \

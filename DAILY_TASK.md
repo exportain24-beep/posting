@@ -1,6 +1,6 @@
 # Daily run — what Claude does every day (unattended)
 
-Goal: keep every **12:30 and 19:30** (Bangladesh) slot filled with a finished **9:16 vertical Short of at most 50 s
+Goal: keep every **09:30, 12:30, 16:30 and 19:30** (Bangladesh) slot (4 a day, owner 27 Dec 2026) filled with a finished **9:16 vertical Short of at most 50 s
 (40–50 s, target 44–48 s; owner's order 6–7 Nov 2026: Shorts only, story style, no long videos)** built from the owner's numbered script prompts, strictly in number order (the next
 unused number from `status`), posted to YouTube (as a Short) + Facebook (native Page video, shown as a Reel)
 (their own APIs, run by `publish.yml`), Instagram (Reel, `ig.yml`) and TikTok, LinkedIn, X (Buffer).
@@ -17,7 +17,15 @@ differences listed in this file override it** — above all: the video is now a 
 Nobody is watching: never stop to ask. If something blocks, finish what can be finished and report it in the final
 message (that message is what the owner is notified about).
 
-## Owner's order — 13 Nov 2026 (newest; wins over everything below)
+## Owner's order — 27 Dec 2026: 4 Shorts a day
+**Four Shorts a day at 09:30, 12:30, 16:30 and 19:30 Bangladesh time**, made exactly the way the two daily Shorts were made
+before (same format, voice, length, story style, platforms). **From 3 Jan 2027 it doubles to eight a day**: 07:30, 09:30,
+11:30, 13:30, 15:30, 17:30, 19:30, 21:30 (`slots_from` in config.json switches by itself). One Short per run. The task runs every
+3 hours; `free_slots` only shows slots of the next 28 h, so when it is empty there is nothing to build: stop. Never post
+outside these slots. All times are Bangladesh time.
+This replaces "two Shorts a day, 12:30 and 19:30" wherever it appears below.
+
+## Owner's order — 13 Nov 2026 (wins over everything below it)
 1. **No Facebook photo cards any more.** Do not write `cards.json`, do not run `tools/cards.py`, no
    `facebook_photos` block in post.json. `config.json` → `facebook_photos.enabled` is false; publish.py cancels any photo
    post that is still scheduled. Never turn it back on unless the owner asks.
@@ -171,7 +179,7 @@ now). Read its notes. During the run, when any step fails:
 - No free slots → nothing to build; go to step 6.
 - **Exactly one video per run, for the earliest free slot** (`free_slots[0]`), with `next_script`. The video is
   uploaded as soon as it is ready and **scheduled** for its slot (`--mode live`), so it goes public exactly at
-  12:30 / 18:00 on every platform. If a run fails, the next run takes the earliest free slot.
+  its slot on every platform. If a run fails, the next run takes the earliest free slot.
 - If less than 50 min is left before the slot when the video is ready, deliver to the next free slot instead
   (edit `slot` in post.json); never post late or out of order.
 - No unused scripts → build nothing; report "scripts finished".

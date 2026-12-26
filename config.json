@@ -1,10 +1,24 @@
 {
  "timezone_offset_hours": 6,
  "slots_local": [
+  "09:30",
   "12:30",
+  "16:30",
   "19:30"
  ],
- "plan_ahead_hours": 60,
+ "slots_from": {
+  "2027-01-03": [
+   "07:30",
+   "09:30",
+   "11:30",
+   "13:30",
+   "15:30",
+   "17:30",
+   "19:30",
+   "21:30"
+  ]
+ },
+ "plan_ahead_hours": 28,
  "min_lead_minutes": 120,
  "min_scripts_warning": 4,
  "voice_id": "3XjJ1C8taYP9CHnHKmK5",
