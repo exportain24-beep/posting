@@ -25,6 +25,17 @@ before (same format, voice, length, story style, platforms). **From 3 Jan 2027 i
 outside these slots. All times are Bangladesh time.
 This replaces "two Shorts a day, 12:30 and 19:30" wherever it appears below.
 
+**Better graphics (owner, 27 Dec 2026: smoother, more realistic).**
+- Right after `new_project.sh … --916` run `bash tools/cinema/apply.sh $P <pfx>` (same prefix). It lights every flat colour,
+  smooths all `popIn`/`slideIn`/`pulse` entrances and adds depth. Put `data-flat` on a shape that must keep its exact flat colour
+  (national flags, logos). Check the QA sheets: if a shape has vanished or looks wrong, fix that scene; if the pass itself breaks
+  the build, delete `$P/js/zz_cinema.js` and say so in the report. Never miss a slot because of it.
+- Draw places, not slides: at least 4 of the 5–7 scenes show a real setting (factory floor, port with crane and vessel, customs
+  counter, bank desk, field, truck on a road, warehouse) with foreground, middle and background. At most one scene is a list on a card.
+- People and products are big (a person at least 600 px tall, a product at least 350 px) and stand on the ground with a contact shadow.
+- Movement follows real weight: things arrive fast and settle slowly, heavy things (container, truck, ship) move slower than light ones,
+  background layers move less than the foreground (parallax). Nothing starts or stops abruptly.
+
 ## Owner's order — 13 Nov 2026 (wins over everything below it)
 1. **No Facebook photo cards any more.** Do not write `cards.json`, do not run `tools/cards.py`, no
    `facebook_photos` block in post.json. `config.json` → `facebook_photos.enabled` is false; publish.py cancels any photo
