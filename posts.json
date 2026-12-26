@@ -1,243 +1,5 @@
 {
  "posts": {
-  "059-market-research": {
-   "script": "059",
-   "slot": "2026-10-18T00:29+06:00",
-   "done": {
-    "youtube": "D7AemWjA28c",
-    "facebook": "2201923220754736",
-    "twitter": "6ad3b63cae173d6e00c9e82e",
-    "tiktok": "6ad3b683769b4579348b8874",
-    "linkedin": "6ad3b68ee272c4918f97644b"
-   },
-   "errors": {},
-   "mode": "now",
-   "updated": "2026-10-17T17:55:08.521421+00:00"
-  },
-  "060-product-qualification": {
-   "script": "060",
-   "slot": "2026-10-18T12:30:00+06:00",
-   "done": {
-    "youtube": "O1hU3Kca5YQ",
-    "facebook": "1146411231659915",
-    "tiktok": "6ad3d0b70a208cb323363dc9",
-    "linkedin": "6ad3d0b8769b457934913fe3",
-    "twitter": "6ad3d0b9e272c4918f9c8b17"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-17T19:46:36.093878+00:00"
-  },
-  "061-low-budget-products": {
-   "script": "061",
-   "slot": "2026-10-18T18:00:00+06:00",
-   "done": {
-    "youtube": "rl6ZaJOWwq0",
-    "facebook": "1426444406330982",
-    "tiktok": "6ad45c24938409f1d0b8f56d",
-    "linkedin": "6ad45c240b0d72757a0b888a",
-    "twitter": "6ad45c25938409f1d0b8f599"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-18T05:41:09.048745+00:00"
-  },
-  "062-big-sectors-hard": {
-   "script": "062",
-   "slot": "2026-10-19T12:30:00+06:00",
-   "done": {
-    "youtube": "XA_nOhSs7MM",
-    "facebook": "1468626191586263",
-    "tiktok": "6ad48ebc938409f1d0c35595",
-    "linkedin": "6ad48ebdae173d6e00f46f70",
-    "twitter": "6ad48ebdae173d6e00f46faf"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-18T09:16:58.934439+00:00"
-  },
-  "063-unusual-products": {
-   "script": "063",
-   "slot": "2026-10-19T18:00:00+06:00",
-   "done": {
-    "youtube": "prEgJK8SXgI",
-    "facebook": "1121330937249876",
-    "tiktok": "6ad5a0dd769b457934f1de7b",
-    "linkedin": "6ad5a0dd938409f1d0fd3248",
-    "twitter": "6ad5a0de938409f1d0fd3274"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-19T04:46:31.579710+00:00"
-  },
-  "064-caps-vs-bicycles": {
-   "script": "064",
-   "slot": "2026-10-20T12:30:00+06:00",
-   "done": {
-    "youtube": "1PUdaoGRMeo",
-    "facebook": "1094968210107414",
-    "tiktok": "6ad5ea160a846dac96d3560a",
-    "linkedin": "6ad5ea16447c92839aac8103",
-    "twitter": "6ad5ea180a846dac96d35688"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-19T09:58:20.221608+00:00"
-  },
-  "065-cashew-spice-reexport": {
-   "script": "065",
-   "slot": "2026-10-20T18:00:00+06:00",
-   "done": {
-    "youtube": "M-TioSFw5do",
-    "facebook": "1430750939200406",
-    "tiktok": "6ad73a0f9204fdb170437372",
-    "linkedin": "6ad73a100b25f71ece5921cb",
-    "twitter": "6ad73a114cdd36fcb10ef5ef"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-20T09:52:35.374577+00:00"
-  },
-  "067-gi-products": {
-   "script": "067",
-   "slot": "2026-10-23T20:00:00+06:00",
-   "done": {
-    "youtube": "1X5Kt5CXcf8",
-    "facebook": "1145737864564969",
-    "tiktok": "6adb4a414553446d6b7c0e22",
-    "linkedin": "6adb4a424553446d6b7c0e4f",
-    "twitter": "6adb4a43cc968328789ecc43"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-23T11:51:05.190213+00:00"
-  },
-  "066-district-products": {
-   "script": "066",
-   "slot": "2026-10-23T19:30:00+06:00",
-   "done": {
-    "youtube": "at-cZsmFHOs",
-    "facebook": "2186842836044691",
-    "tiktok": "6adb59bc4553446d6b805c10",
-    "linkedin": "6adb59be2e6bddea9840159d",
-    "twitter": "6adb59bf4553446d6b805c6b"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-23T12:56:59.893578+00:00"
-  },
-  "068-perishable-products": {
-   "script": "068",
-   "slot": "2026-10-24T12:30:00+06:00",
-   "done": {
-    "youtube": "Sm04Y0LhJbU",
-    "facebook": "2106310073306201",
-    "tiktok": "6adc3ba98b3d437ddca0f517",
-    "linkedin": "6adc3bab6887a2efc19d4de0",
-    "twitter": "6adc3bac0b5343d070679633"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-24T05:00:34.812401+00:00"
-  },
-  "069-food-shelf-life": {
-   "script": "069",
-   "slot": "2026-10-24T18:00:00+06:00",
-   "done": {
-    "youtube": "1YIHF8u6jW4",
-    "facebook": "1054950180921799",
-    "tiktok": "6adc768b3d5b27036b76deba",
-    "linkedin": "6adc768d0b5343d07074ccff",
-    "twitter": "6adc768e3d5b27036b76df35"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-24T09:11:09.870878+00:00"
-  },
-  "070-hiding-defects": {
-   "script": "070",
-   "slot": "2026-10-25T12:30:00+06:00",
-   "done": {
-    "youtube": "aMS1F6m1GiQ",
-    "facebook": "1664090448894876",
-    "tiktok": "6add83c4bd33ce99c35595a1",
-    "linkedin": "6add83c58b3d437ddcef20a3",
-    "twitter": "6add83c63d5b27036bb6cc63"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-25T04:20:09.889754+00:00"
-  },
-  "071-cash-incentive-products": {
-   "script": "071",
-   "slot": "2026-10-25T18:00:00+06:00",
-   "done": {
-    "youtube": "nBC5j3oEtms",
-    "facebook": "2696424124126526",
-    "tiktok": "6addd1a43d5b27036bc6eba2",
-    "linkedin": "6addd1a53d5b27036bc6ec26",
-    "twitter": "6addd1a53d5b27036bc6ec6a"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-25T09:52:30.564190+00:00"
-  },
-  "072-epb-data-demand": {
-   "script": "072",
-   "slot": "2026-10-26T12:30:00+06:00",
-   "done": {
-    "youtube": "1iMGWzCG5bs",
-    "facebook": "4183320611972540",
-    "tiktok": "6aded6e30b5343d0700cb494",
-    "linkedin": "6aded6e53d5b27036b0d7f92",
-    "twitter": "6aded6e5bd33ce99c3ab7ec0"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-26T04:27:10.570003+00:00"
-  },
-  "073-itc-trade-map": {
-   "script": "073",
-   "slot": "2026-10-26T18:00:00+06:00",
-   "done": {
-    "youtube": "9a5-T7JRYOY",
-    "facebook": "2380830999387151",
-    "tiktok": "6adf22f8c9a1df2d06c9ff81",
-    "linkedin": "6adf22fa067017422242acb1",
-    "twitter": "6adf22fb47c45bda994addea"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-26T09:51:45.146606+00:00"
-  },
-  "074-local-raw-materials": {
-   "script": "074",
-   "slot": "2026-10-27T12:30:00+06:00",
-   "done": {
-    "youtube": "1FZ4crtmDX4",
-    "facebook": "2343344686488441",
-    "tiktok": "6ae026f805551cc3592014db",
-    "linkedin": "6ae026fa05551cc359201508",
-    "twitter": "6ae026fa8f5aed9e2e3717b4"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-27T04:21:06.444561+00:00"
-  },
-  "075-raw-vs-processed": {
-   "script": "075",
-   "slot": "2026-10-27T18:00:00+06:00",
-   "done": {
-    "youtube": "nMWMqW-77XM",
-    "facebook": "29025317840441108",
-    "tiktok": "6ae086b488ceacaed1ff3c9e",
-    "linkedin": "6ae086b588ceacaed1ff3d17",
-    "twitter": "6ae086b5a21f4739ba99aaff"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-10-27T11:09:28.472982+00:00"
-  },
   "076-green-products": {
    "script": "076",
    "slot": "2026-10-28T12:30:00+06:00",
@@ -790,6 +552,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-11-15T08:12:30.919229+00:00"
+  },
+  "114-finding-buyers-hard": {
+   "script": "114",
+   "slot": "2026-12-27T09:30:00+06:00",
+   "done": {
+    "youtube": "mDDRt-qCc9U",
+    "facebook": "2493317901475310",
+    "tiktok": "6b2ff7473b7750b7ea152f64",
+    "linkedin": "6b2ff7482b0a8710745b96e8",
+    "twitter": "6b2ff749b240e18b870916ce"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-26T17:19:28.756248+00:00"
   }
  }
 }
