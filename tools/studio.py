@@ -173,6 +173,13 @@ def cmd_status():
     media = pending_media(md)
     scripts = prompt_numbers(cd)
     used = {r.get("script") for r in state["posts"].values()} | {m.get("script") for m in media.values()}
+    # publish.py prunes state posts older than 60 days and deliver prunes media, so older episodes would look unused
+    # again (seen 26 Dec 2026: next_script fell back to 060). Every made episode has content:voice/<NNN>-…; count
+    # those up to the newest known script as used.
+    vd = os.path.join(cd, "voice")
+    hi = max((x for x in used if x), default="")
+    if os.path.isdir(vd) and hi:
+        used |= {n[:3] for n in os.listdir(vd) if n[:3].isdigit() and n[:3] <= hi}
     taken = {parse_slot(r["slot"]).astimezone(TZ).isoformat() for r in state["posts"].values()} | \
             {parse_slot(m["slot"]).astimezone(TZ).isoformat() for m in media.values()}
     unused = [s for s in scripts if s not in used]
