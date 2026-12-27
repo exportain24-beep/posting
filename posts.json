@@ -622,6 +622,21 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-27T07:26:06.700051+00:00"
+  },
+  "120-linkedin-find-importers": {
+   "script": "120",
+   "slot": "2026-12-28T16:30:00+06:00",
+   "done": {
+    "youtube": "pxo6WCJ6tfY",
+    "facebook": "1068510269599235",
+    "linkedin": "6b30e8ede1a66c0620b40cc2",
+    "twitter": "6b30e8ee099bea9d03f6da63"
+   },
+   "errors": {
+    "tiktok": "createPost: Invalid post: Video could not be read from its URL."
+   },
+   "mode": "live",
+   "updated": "2026-12-27T10:29:55.568277+00:00"
   }
  }
 }
