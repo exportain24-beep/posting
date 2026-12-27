@@ -37,6 +37,14 @@ A run is not finished until `status` shows all five scheduled platforms in `post
 - Draw places, not slides: at least 4 of the 5–7 scenes show a real setting (factory floor, port with crane and vessel, customs
   counter, bank desk, field, truck on a road, warehouse) with foreground, middle and background. At most one scene is a list on a card.
 - People and products are big (a person at least 600 px tall, a product at least 350 px) and stand on the ground with a contact shadow.
+- **People come from the rig, not drawn by hand (28 Dec 2026).** `apply.sh` adds `human()` / `humanUpd()`: they breathe, blink, look and act.
+  In `svg`: `${human('ar',300,1385,850,{outfit:'panjabi',top:'#efe6d2',vest:'#7a4a22',beard:1})}` (feet at x,y; height in px; the head ends at y − height,
+  keep cards and chips clear of it). In `upd`: `humanUpd(q,'ar',lt,t,{poses:[[0,'idle'],[bt(1),'phone'],[bt(3),'worry']],mood:[[0,0],[bt(3),-1]],look:.8})`.
+  Poses: idle talk point pointL phone think welcome worry hips carry wave cheer; mood −1…1; look −1 left … 1 right; walk in with
+  `walk:[0,1.9,-620]` (from s, to s, px). Change pose on the words, so the person does what the voice says; `point`/`look` toward the card it
+  names (about 330 px reach at height 850). Looks: outfit shirt tshirt panjabi suit salwar sari; hair short side bald long bun hijab; hat cap helmet tupi;
+  glasses beard mustache grey skin apron vest bottom; hold paper box sack (box, sack with `carry`). The same person keeps the same
+  look and id in all scenes of a video; every video gets a different main person.
 - Movement follows real weight: things arrive fast and settle slowly, heavy things (container, truck, ship) move slower than light ones,
   background layers move less than the foreground (parallax). Nothing starts or stops abruptly.
 - **Picture = voice (27 Dec 2026).** With the cinema pass a `popG`/`slideG` card is now invisible until its spoken key (no more grey
