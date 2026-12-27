@@ -630,13 +630,12 @@
     "youtube": "pxo6WCJ6tfY",
     "facebook": "1068510269599235",
     "linkedin": "6b30e8ede1a66c0620b40cc2",
-    "twitter": "6b30e8ee099bea9d03f6da63"
+    "twitter": "6b30e8ee099bea9d03f6da63",
+    "tiktok": "6b30e987cd21efd26281c9e7"
    },
-   "errors": {
-    "tiktok": "createPost: Invalid post: Video could not be read from its URL."
-   },
+   "errors": {},
    "mode": "live",
-   "updated": "2026-12-27T10:29:55.568277+00:00"
+   "updated": "2026-12-27T10:33:08.969277+00:00"
   }
  }
 }
