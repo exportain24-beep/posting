@@ -594,6 +594,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-26T22:31:56.706264+00:00"
+  },
+  "117-paid-vs-free-buyers": {
+   "script": "117",
+   "slot": "2026-12-27T19:30:00+06:00",
+   "done": {
+    "youtube": "dsx9U3dhEVw",
+    "facebook": "1736236151229307",
+    "tiktok": "6b306963b240e18b8732b016",
+    "linkedin": "6b3069643b7750b7ea3f5717",
+    "twitter": "6b306965e8ca6160c70cb21a"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-27T01:26:30.039709+00:00"
   }
  }
 }
