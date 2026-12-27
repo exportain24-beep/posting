@@ -608,6 +608,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-27T01:26:30.039709+00:00"
+  },
+  "118-facebook-ads-buyer-target": {
+   "script": "118",
+   "slot": "2026-12-28T09:30:00+06:00",
+   "done": {
+    "youtube": "TmPbR9qu1HA",
+    "facebook": "1901730144343750",
+    "tiktok": "6b3093d97c55a0d32575e812",
+    "linkedin": "6b3093dab240e18b873f142a",
+    "twitter": "6b3093db7c55a0d32575e814"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-27T04:27:21.685432+00:00"
   }
  }
 }
