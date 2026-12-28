@@ -34,8 +34,15 @@ A run is not finished until `status` shows all five scheduled platforms in `post
   smooths all `popIn`/`slideIn`/`pulse` entrances and adds depth. Put `data-flat` on a shape that must keep its exact flat colour
   (national flags, logos). Check the QA sheets: if a shape has vanished or looks wrong, fix that scene; if the pass itself breaks
   the build, delete `$P/js/zz_cinema.js` and say so in the report. Never miss a slot because of it.
-- Draw places, not slides: at least 4 of the 5–7 scenes show a real setting (factory floor, port with crane and vessel, customs
-  counter, bank desk, field, truck on a road, warehouse) with foreground, middle and background. At most one scene is a list on a card.
+- **Places come ready-made (29 Dec 2026), not slides and not a flat wall.** At least 4 of the 5–7 scenes stand in a real setting that fits the sentence.
+  `apply.sh` adds `place(kind,id,{time,accent,sign})`; it is the FIRST thing in `svg` (it replaces the background rect), then `human()`, products, cards:
+  `${place('port','s2p',{time:'evening'})}${human('ar',290,1385,850,{…})}…`. Kinds: `port` (ship, crane loading) `warehouse` (racks, forklift, truck)
+  `factory` (sewing line) `office` `bank` (counters) `customs` (officer, X-ray belt) `farm` (field, house) `road` (export truck). `time`: day evening night;
+  `sign` = Bangla text on its board (bank, customs, warehouse, truck). Everything in it moves by itself, nothing to write in `upd`.
+  People stand at y 1385 (x ≈ 280 or 800), cards at y 330–900, floor stays free from y 1400. Match the voice (shipment → port or road, papers → customs, LC →
+  bank, product → factory, warehouse or farm), use each kind once per video, and add 1–2 own drawings of the topic (the real product, big, on the floor
+  or table). Another place (shop, airport, fair hall) you draw yourself with the same depth: pale far layer, middle, floor, dark foreground at the bottom.
+  At most one scene is a list on a card, and a card never stands empty: its title and first line arrive together.
 - People and products are big (a person at least 600 px tall, a product at least 350 px) and stand on the ground with a contact shadow.
 - **People come from the rig, not drawn by hand (28 Dec 2026).** `apply.sh` adds `human()` / `humanUpd()`: they breathe, blink, look and act.
   In `svg`: `${human('ar',300,1385,850,{outfit:'panjabi',top:'#efe6d2',vest:'#7a4a22',beard:1})}` (feet at x,y; height in px; the head ends at y − height,
@@ -44,7 +51,7 @@ A run is not finished until `status` shows all five scheduled platforms in `post
   `walk:[0,1.9,-620]` (from s, to s, px). Change pose on the words, so the person does what the voice says; `point`/`look` toward the card it
   names (about 330 px reach at height 850). Looks: outfit shirt tshirt panjabi suit salwar sari; hair short side bald long bun hijab; hat cap helmet tupi;
   glasses beard mustache grey skin apron vest bottom; hold paper box sack (box, sack with `carry`). The same person keeps the same
-  look and id in all scenes of a video; every video gets a different main person.
+  look and id in all scenes of a video; every video gets a different main person: other outfit, colour, hair/beard than the last two videos (124 and 125 looked like the same man).
 - Movement follows real weight: things arrive fast and settle slowly, heavy things (container, truck, ship) move slower than light ones,
   background layers move less than the foreground (parallax). Nothing starts or stops abruptly.
 - **Picture = voice (27 Dec 2026).** With the cinema pass a `popG`/`slideG` card is now invisible until its spoken key (no more grey

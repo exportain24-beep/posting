@@ -1,5 +1,18 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-29 Ready-made real places
+- Safety check: 122-125 (built with the people rig) rendered and posted fine; all four used the rig as intended.
+- Research: depth by overlap, paler and less detailed distance, dark warm foreground, masterclass.com/articles/depth-in-art-explained
+- Weakness (seen in the published 122, 124, 125): behind the good person stood a flat wall or a few green circles, so port, bank and customs were only
+  named; large empty areas; every run drew its settings anew. 124 and 125 had the same-looking man; some cards stood empty for a second.
+- Change: `place()`: eight 9:16 settings (port, warehouse, factory, office, bank, customs, farm, road) in day, evening and night light, with parallax, haze and
+  their own motion (crane, forklift, belt, truck, trees, sewing line). Copied into each project by apply.sh; projects that do not use it are unchanged.
+- Files: tools/cinema/zb_places.js (new), tools/cinema/apply.sh, DAILY_TASK.md (section Better graphics)
+- Test: apply.sh, build, check_js, QA sheets of all eight places in different light with a person and a card; full render of 5 scenes with simple
+  settings 160 s, with places 163 s; 0 frozen stretches, loudness fine; no voice step used.
+- Result: kept. Watch: does the task use the places, and not the same ones every day? Revert commit: none.
+- Next idea: shop / supermarket abroad and trade-fair hall as further places; hands holding the real product in close-up.
+
 ## 2026-12-28 Living people rig
 - Safety check: 116-121 (built with the clean scene push) rendered and posted fine; one publish run of 27 Dec 10:29 UTC failed and its retry passed.
 - Research: Adobe Character Animator's body behaviours (random blinks, breathing, walk with arm swing),
