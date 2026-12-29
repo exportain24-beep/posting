@@ -710,8 +710,16 @@
   "128-google-free-importer-directory": {
    "script": "128",
    "slot": "2026-12-30T16:30:00+06:00",
-   "done": {},
-   "errors": {}
+   "done": {
+    "youtube": "xflKxT-zulQ",
+    "facebook": "4049686235179067",
+    "tiktok": "6b3370ac7ea0379e222ab837",
+    "linkedin": "6b3370ae13c76ae062302faf",
+    "twitter": "6b3370af540cfa944392b632"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-29T08:33:34.235687+00:00"
   }
  }
 }
