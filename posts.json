@@ -720,6 +720,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-29T08:33:34.235687+00:00"
+  },
+  "129-diaspora-first-buyer": {
+   "script": "129",
+   "slot": "2026-12-30T19:30:00+06:00",
+   "done": {
+    "youtube": "PTyIDaARSPs",
+    "facebook": "1540167751314059",
+    "tiktok": "6b338aeb5a6ad1030a3eace8",
+    "linkedin": "6b338aec7ea0379e2234dae9",
+    "twitter": "6b338aedf01cea63a0f21485"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-29T10:25:43.873942+00:00"
   }
  }
 }
