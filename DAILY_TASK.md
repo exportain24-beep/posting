@@ -43,6 +43,14 @@ A run is not finished until `status` shows all five scheduled platforms in `post
   bank, product → factory, warehouse or farm), use each kind once per video, and add 1–2 own drawings of the topic (the real product, big, on the floor
   or table). Another place (shop, airport, fair hall) you draw yourself with the same depth: pale far layer, middle, floor, dark foreground at the bottom.
   At most one scene is a list on a card, and a card never stands empty: its title and first line arrive together.
+- **Go close (30 Dec 2026): 2–3 scenes of every video are close-ups, never two in a row.** Videos 128 and 129 were seven times the same shot: whole
+  person, card above the head, a website in a sewing hall. `apply.sh` adds `closeup(kind,id,{sleeve,skin,time,screen})`, first in `svg`, instead of
+  `place()` and `human()`: `laptop` (Google, website, spreadsheet, e-mail; canvas of `screen` 900×560), `phone` (chat, call, app, bank message; 480×900),
+  `paper` (contract, LC, invoice, list, a pen in the hand; 760×880), `product` (the real product in two hands, `w` px wide, drawn from 0,0 = middle of its
+  bottom edge upwards). `screen` = normal drawing with `tx`, `lat`, `card`, own `data-k` keys; text at least 40 px. `sleeve` and `skin` = those of the
+  person in the wide shots. In `upd`: `closeUpd(q,'c1',lt,t,{tap:[[bt(1),450,120]]})`: cursor, thumb or pen is there and taps exactly on that word; let the
+  tapped thing react (page opens, tick appears) 0.1 s later. On `phone` tap the right edge of a button, the thumb covers what is below it. One heading fits
+  at y 190–280. Rule of thumb: what somebody reads, types, signs or holds = close-up; where somebody is or what happens there = `place()`.
 - People and products are big (a person at least 600 px tall, a product at least 350 px) and stand on the ground with a contact shadow.
 - **People come from the rig, not drawn by hand (28 Dec 2026).** `apply.sh` adds `human()` / `humanUpd()`: they breathe, blink, look and act.
   In `svg`: `${human('ar',300,1385,850,{outfit:'panjabi',top:'#efe6d2',vest:'#7a4a22',beard:1})}` (feet at x,y; height in px; the head ends at y − height,

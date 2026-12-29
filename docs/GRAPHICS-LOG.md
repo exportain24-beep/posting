@@ -1,5 +1,18 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-30 Close-ups: laptop, phone, paper, product in the hands
+- Safety check: 126-129 (built with people and places) rendered and posted fine; the cancelled Instagram runs were followed by successful ones.
+- Research: start wide for the setting, go close when something must be read or handled, magichour.ai/blog/camera-shot-sizes
+- Weakness (seen in the published 128 and 129): seven times the same shot, a whole person with a card above the head; Google, a website and a spreadsheet
+  floated in a farm, a sewing hall and a warehouse; texts on these cards were small; some cards stood empty for a second.
+- Change: `closeup()` / `closeUpd()`: four close shots with hands in the person's sleeve and skin colour; fingers type, a cursor, thumb or pen lands on the
+  spoken word; soft room behind. Copied into each project by apply.sh; projects that do not use it are unchanged.
+- Files: tools/cinema/zc_closeups.js (new), tools/cinema/apply.sh, DAILY_TASK.md (section Better graphics)
+- Test: apply.sh, build, check_js, board_check, QA sheets, full 9:16 render of 7 scenes with the real voice of 128 (no voice step): 226 s with wide shots,
+  224 s with close-ups; 0 frozen stretches, -13.7 LUFS.
+- Result: kept. Watch: 2-3 close-ups per video, not in every scene; headings below the logo. Revert commit: none.
+- Next idea: shop / supermarket abroad and trade-fair hall as further places; the logo is hard to see on night scenes.
+
 ## 2026-12-29 Ready-made real places
 - Safety check: 122-125 (built with the people rig) rendered and posted fine; all four used the rig as intended.
 - Research: depth by overlap, paler and less detailed distance, dark warm foreground, masterclass.com/articles/depth-in-art-explained
