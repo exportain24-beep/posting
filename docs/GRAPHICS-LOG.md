@@ -1,7 +1,7 @@
 # Graphics log (daily graphics engineer, newest first)
 
 ## 2026-12-31 The buyer's office, shop abroad, trade fair, food factory, craft yard
-- Safety check: 130-133 (built with close-ups) rendered and posted fine and use them well; the cancelled Instagram runs were followed by successful ones.
+- Safety check: 126-129 posted fine, 130-133 (built with close-ups) rendered and are scheduled on all platforms; the cancelled Instagram runs were followed by successful ones.
 - Research: no usable new source today (the pages on 2D background design had no concrete technique); worked from the published videos and the rules of 29 Dec.
 - Weakness (seen in the published 130-133): coir mats, biscuits and silk scarves were all made in the same sewing hall; every script is about the buyer, but he was
   never seen; three of the four videos ended in the port; the dark green logo vanished on night scenes; Latin signs came out in a serif font.
