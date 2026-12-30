@@ -734,6 +734,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-29T10:25:43.873942+00:00"
+  },
+  "130-facebook-groups-importers": {
+   "script": "130",
+   "slot": "2026-12-31T09:30:00+06:00",
+   "done": {
+    "youtube": "B9AjfAeYmQ8",
+    "facebook": "1573774581399068",
+    "tiktok": "6b345e03ee76f8b08e3d58ac",
+    "linkedin": "6b345e0457756705bf887eff",
+    "twitter": "6b345e0557756705bf887f01"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-30T01:26:37.703056+00:00"
   }
  }
 }
