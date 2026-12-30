@@ -34,14 +34,20 @@ A run is not finished until `status` shows all five scheduled platforms in `post
   smooths all `popIn`/`slideIn`/`pulse` entrances and adds depth. Put `data-flat` on a shape that must keep its exact flat colour
   (national flags, logos). Check the QA sheets: if a shape has vanished or looks wrong, fix that scene; if the pass itself breaks
   the build, delete `$P/js/zz_cinema.js` and say so in the report. Never miss a slot because of it.
-- **Places come ready-made (29 Dec 2026), not slides and not a flat wall.** At least 4 of the 5–7 scenes stand in a real setting that fits the sentence.
-  `apply.sh` adds `place(kind,id,{time,accent,sign})`; it is the FIRST thing in `svg` (it replaces the background rect), then `human()`, products, cards:
-  `${place('port','s2p',{time:'evening'})}${human('ar',290,1385,850,{…})}…`. Kinds: `port` (ship, crane loading) `warehouse` (racks, forklift, truck)
-  `factory` (sewing line) `office` `bank` (counters) `customs` (officer, X-ray belt) `farm` (field, house) `road` (export truck). `time`: day evening night;
-  `sign` = Bangla text on its board (bank, customs, warehouse, truck). Everything in it moves by itself, nothing to write in `upd`.
-  People stand at y 1385 (x ≈ 280 or 800), cards at y 330–900, floor stays free from y 1400. Match the voice (shipment → port or road, papers → customs, LC →
-  bank, product → factory, warehouse or farm), use each kind once per video, and add 1–2 own drawings of the topic (the real product, big, on the floor
-  or table). Another place (shop, airport, fair hall) you draw yourself with the same depth: pale far layer, middle, floor, dark foreground at the bottom.
+- **Places come ready-made (29 and 31 Dec 2026), not slides and not a flat wall.** At least 4 of the 5–7 scenes stand in a real setting that fits the sentence.
+  `apply.sh` adds `place(kind,id,{time,accent,sign,city,goods})`; it is the FIRST thing in `svg` (it replaces the background rect), then `human()`, products, cards:
+  `${place('port','s2p',{time:'evening'})}${human('ar',290,1385,850,{…})}…`. Choose by what the voice says, each kind once per video:
+  - the buyer (answers, reads the mail, agrees, abroad) → `buyer` = his own office with the town in the window: `city` europe | gulf | usa | asia
+  - sold abroad, market, retail, demand → `shop` (supermarket shelf); fair, first meeting, samples → `fair` (hall, Bangladesh stand)
+  - making it: **clothes only** → `factory` (sewing hall) | food, biscuits, spices, frozen → `food` (oven, belt) | jute, coir, handicraft, mats, silk → `craft`
+    (women weaving) | fruit, vegetables, fish → `farm`. 130, 131 and 133 showed coir mats, biscuits and silk scarves in the same sewing hall: never again.
+  - goods ready → `warehouse` (forklift); shipment → `port` or `road`; papers → `customs`; LC, payment → `bank`; own desk → `office`
+  `time`: day evening night; `sign` = text on its board (bank, customs, warehouse, truck, shop, fair, desk of the buyer). `goods` (shop, fair, food, craft, buyer) =
+  your own drawing of the product, about 100 px wide, drawn upwards from 0,0: it then stands on the foreign shelf, on the stand, on the belt, on the buyer's
+  desk. Everything in it moves by itself, nothing to write in `upd`. People stand at y 1385 (x ≈ 280 or 800; `buyer` and `fair` 280, `shop` 800), cards at y 330–900, floor
+  stays free from y 1400. Add 1–2 own drawings of the topic (the real product, big, on the floor or table).
+  **The buyer is a person we see (31 Dec 2026):** almost every script is about him, but he was only a name on a card. In at least one scene of such a video he stands in his
+  `buyer` office as a `human()` with his own look (suit, other skin and hair), reacting: phone, think, wave, cheer. Do not end every video in the port.
   At most one scene is a list on a card, and a card never stands empty: its title and first line arrive together.
 - **Go close (30 Dec 2026): 2–3 scenes of every video are close-ups, never two in a row.** Videos 128 and 129 were seven times the same shot: whole
   person, card above the head, a website in a sewing hall. `apply.sh` adds `closeup(kind,id,{sleeve,skin,time,screen})`, first in `svg`, instead of

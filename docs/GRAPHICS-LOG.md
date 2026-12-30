@@ -1,5 +1,18 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-31 The buyer's office, shop abroad, trade fair, food factory, craft yard
+- Safety check: 130-133 (built with close-ups) rendered and posted fine and use them well; the cancelled Instagram runs were followed by successful ones.
+- Research: no usable new source today (the pages on 2D background design had no concrete technique); worked from the published videos and the rules of 29 Dec.
+- Weakness (seen in the published 130-133): coir mats, biscuits and silk scarves were all made in the same sewing hall; every script is about the buyer, but he was
+  never seen; three of the four videos ended in the port; the dark green logo vanished on night scenes; Latin signs came out in a serif font.
+- Change: `place()` has five more kinds: `buyer` (four types of town in the window), `shop`, `fair`, `food`, `craft`; option `goods` puts the video's own product on shelf,
+  stand, belt or desk; soft light behind the logo in night places and night close-ups; signs in the brand font. Rules: which place for which sentence, the buyer is seen.
+- Files: tools/cinema/zb_places.js, zc_closeups.js, DAILY_TASK.md (section Better graphics)
+- Test: apply.sh, build, check_js, board_check, sheets of all new places by day, evening and night, full 9:16 render of 6 scenes with the real voice of 133 (no voice step):
+  old places 200 s, new ones 188 s; 0 frozen stretches; projects that do not use them are unchanged.
+- Result: kept. Watch: does the buyer appear, is `factory` used for clothes only? Revert commit: none.
+- Next idea: two people in one frame who talk to each other (split call: Bangladesh below, buyer above); closer framing of `place()` + `human()` (waist up).
+
 ## 2026-12-30 Close-ups: laptop, phone, paper, product in the hands
 - Safety check: 126-129 (built with people and places) rendered and posted fine; the cancelled Instagram runs were followed by successful ones.
 - Research: start wide for the setting, go close when something must be read or handled, magichour.ai/blog/camera-shot-sizes
