@@ -748,6 +748,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-30T01:26:37.703056+00:00"
+  },
+  "131-first-email-proposal": {
+   "script": "131",
+   "slot": "2026-12-31T12:30:00+06:00",
+   "done": {
+    "youtube": "bAjC81jgeQM",
+    "facebook": "2341905256643590",
+    "tiktok": "6b34880783506ddadd14d8d6",
+    "linkedin": "6b34880983506ddadd14da01",
+    "twitter": "6b34880a929979eff798d234"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-30T04:25:31.110388+00:00"
   }
  }
 }
