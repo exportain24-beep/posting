@@ -774,6 +774,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-31T01:25:16.367773+00:00"
+  },
+  "135-international-trade-show": {
+   "script": "135",
+   "slot": "2027-01-01T12:30:00+06:00",
+   "done": {
+    "youtube": "nI4fPOc6ioI",
+    "facebook": "1956984322661083",
+    "tiktok": "6b35db910ddb17bb3e3b8cd7",
+    "linkedin": "6b35db921ce30ac4b7486806",
+    "twitter": "6b35db93897ea29066dfc737"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-31T04:34:16.739466+00:00"
   }
  }
 }
