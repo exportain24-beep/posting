@@ -787,6 +787,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-31T07:31:26.769492+00:00"
+  },
+  "137-dhaka-trade-fair": {
+   "script": "137",
+   "slot": "2027-01-01T19:30:00+06:00",
+   "done": {
+    "youtube": "rxwqR_iT7Ro",
+    "facebook": "1859203865406766",
+    "tiktok": "6b362f841ce30ac4b7699834",
+    "linkedin": "6b362f85897ea2906601a943",
+    "twitter": "6b362f866fcef7f14c799822"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-31T10:32:18.397238+00:00"
   }
  }
 }
