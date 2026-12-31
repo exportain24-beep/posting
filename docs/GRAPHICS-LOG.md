@@ -1,5 +1,18 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2027-01-01 Living cards: a card opens line by line with the voice
+- Safety check: 134-137 (built with the buyer's office, fair, food and craft places) rendered fine and are delivered; the buyer appears in all four, `factory` was not misused.
+- Research: placeholders with a calm shine tell "content is coming", a large blank area looks broken, blog.logrocket.com/ux-design/skeleton-loading-screen-design
+- Weakness (seen in the published 134, 135, 136): seven times a big white card, phone, laptop or a list with empty rows stood there for 1-3 s although the rule of
+  29 Dec forbids it - the rule alone did not help, so the engine does it now.
+- Change: `zd_cards.js`: plays each scene once unseen to learn when every line comes, then the card is as tall as the lines said so far and opens just before the next
+  word; row backgrounds come with their text; phone, laptop and paper show placeholders. The finished card is exactly the old one.
+- Files: tools/cinema/zd_cards.js (new), tools/cinema/apply.sh, DAILY_TASK.md (section Better graphics)
+- Test: apply.sh, build, check_js, board_check, sheets; 6 scenes with the real voice of 135 (no voice step), full 9:16 render fine, 150 frames 17.0 s without and 17.1 s with (not
+  slower), 0 frozen stretches, -13.8 LUFS; the 21 scenes of examples/assoc_9x16: every last picture identical with and without.
+- Result: kept. Watch: does a line ever stick out below its card? Then `data-fixed`. Revert commit: none.
+- Next idea: closer framing (waist up) of `place()` + `human()`; the pencil hand hides the line it writes; two people who talk to each other.
+
 ## 2026-12-31 The buyer's office, shop abroad, trade fair, food factory, craft yard
 - Safety check: 126-129 posted fine, 130-133 (built with close-ups) rendered and are scheduled on all platforms; the cancelled Instagram runs were followed by successful ones.
 - Research: no usable new source today (the pages on 2D background design had no concrete technique); worked from the published videos and the rules of 29 Dec.

@@ -48,7 +48,11 @@ A run is not finished until `status` shows all five scheduled platforms in `post
   stays free from y 1400. Add 1–2 own drawings of the topic (the real product, big, on the floor or table).
   **The buyer is a person we see (31 Dec 2026):** almost every script is about him, but he was only a name on a card. In at least one scene of such a video he stands in his
   `buyer` office as a `human()` with his own look (suit, other skin and hair), reacting: phone, think, wave, cheer. Do not end every video in the port.
-  At most one scene is a list on a card, and a card never stands empty: its title and first line arrive together.
+  At most one scene is a list on a card.
+- **Cards open with the voice (1 Jan 2027), nothing to write for it.** In 134–137 white cards, a phone and a laptop stood empty for 1–3 s. `apply.sh` now lets every card
+  be only as tall as what has been said and open for the next line; phone, laptop and paper show soft placeholders until the real thing comes. It works when
+  each line of a card has its **own `data-k`** and lies fully inside the card, top to bottom in the order of the voice; title without key. The place behind the
+  card is seen now, so nothing important of it may depend on being covered. `data-fixed` on a group around a card keeps it at full size.
 - **Go close (30 Dec 2026): 2–3 scenes of every video are close-ups, never two in a row.** Videos 128 and 129 were seven times the same shot: whole
   person, card above the head, a website in a sewing hall. `apply.sh` adds `closeup(kind,id,{sleeve,skin,time,screen})`, first in `svg`, instead of
   `place()` and `human()`: `laptop` (Google, website, spreadsheet, e-mail; canvas of `screen` 900×560), `phone` (chat, call, app, bank message; 480×900),
