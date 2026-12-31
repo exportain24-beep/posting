@@ -773,6 +773,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-31T04:34:16.739466+00:00"
+  },
+  "136-epb-fair-stall": {
+   "script": "136",
+   "slot": "2027-01-01T16:30:00+06:00",
+   "done": {
+    "youtube": "_R6MSznSNhg",
+    "facebook": "1188263890459837",
+    "tiktok": "6b360513bb0f54f22dbbe80e",
+    "linkedin": "6b3605145871fb99d5bb899d",
+    "twitter": "6b360516897ea29066f01567"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2026-12-31T07:31:26.769492+00:00"
   }
  }
 }
