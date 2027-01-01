@@ -1,5 +1,19 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2027-01-02 Talking shot: two people waist up who really talk
+- Safety check: 138-141 (built with the living cards) rendered fine and are delivered; the cards open line by line as planned, no line sticks out. Cancelled Instagram runs were
+  followed by successful ones.
+- Research: two people in a talk - camera stays on one side of the line between them, each looks toward the other, nofilmschool.com/actor-gaze-180-degree-rule
+- Weakness (seen in the published 138-141): people only as small whole figures over an empty floor, mouths closed while they "talk"; in 140 a card covered the customer's head;
+  deals, questions and answers were lists on a card.
+- Change: `meet()` / `meetUpd()`: waist-up shot of two people (or one) at a table in any `place()`, speech bubbles on the spoken word, mouth and hand of the speaker move, the other one
+  nods, slow push toward the speaker. `human()`: mouth moves in `talk`; new poses `explain`, `explainL`, `talkL`; option `nod`.
+- Files: tools/cinema/ze_talk.js (new), za_people.js, apply.sh, DAILY_TASK.md (section Better graphics)
+- Test: apply.sh, build, check_js, board_check, sheets, subtitles; full 9:16 render of 6 scenes with the real voice of 140 (no voice step): 215 s with five talking shots, 225 s with the
+  same scenes as whole persons; 0 frozen stretches, -13.8 LUFS. Projects that do not use it: only the mouth in pose `talk` is new.
+- Result: kept. Watch: is it used 1-2 times per video, do the bubbles only say what the voice says? Revert commit: none.
+- Next idea: video-call close-up (the buyer's moving face on the laptop); walking shot from the side with the place passing by; covers with a big face.
+
 ## 2027-01-01 Living cards: a card opens line by line with the voice
 - Safety check: 134-137 (built with the buyer's office, fair, food and craft places) rendered fine and are delivered; the buyer appears in all four, `factory` was not misused.
 - Research: placeholders with a calm shine tell "content is coming", a large blank area looks broken, blog.logrocket.com/ux-design/skeleton-loading-screen-design

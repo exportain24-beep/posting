@@ -2,12 +2,13 @@
 // One rig for every story person: real proportions, breathing, blinking, weight shift, arms that act, a walk without sliding feet.
 //   svg: ${human('ar',300,1370,820,{outfit:'panjabi',top:'#e9dcc0',vest:'#7a4a22',beard:1})}   feet at x,y; height in px
 //   upd: humanUpd(q,'ar',lt,t,{poses:[[0,'worry'],[bt(2),'phone']],mood:[[0,-1],[bt(2),1]],look:.6})
-// poses: idle point pointL wave phone think welcome worry hips carry talk cheer   mood: -1 sad .. 0 calm .. 1 happy
+// poses: explain explainL talkL (hand in front of the chest, L = the other hand) idle point pointL wave phone think welcome worry hips carry talk cheer   mood: -1 sad .. 0 calm .. 1 happy
 // look: -1 left .. 1 right (toward the thing the voice names)   walk:[from s,to s,dx px]: comes in from x+dx and stops at x
+// talk (and say:[[s,1],[s,0]]) moves the mouth; nod:1 = nods while somebody else speaks
 // outfit: shirt tshirt panjabi suit salwar sari   bottom colour, vest, tie, apron, hat:'cap'|'helmet'|'tupi', hair:'short'|'side'|'bald'|'long'|'bun'|'hijab',
 // grey:0..1, glasses, beard:1 short 2 full, mustache, skin, hold:'phone'|'paper'|'box'|'sack' (box and sack show with pose carry)
 (function(){ // own scope: a scene file may use any of these names itself without breaking the build
-const HP={idle:[9,-14,9,-14],talk:[10,-20,30,-78],point:[9,-14,80,6],pointL:[80,6,9,-14],wave:[9,-14,128,34],phone:[10,-18,22,-128],think:[24,-84,13,-150],
+const HP={idle:[9,-14,9,-14],talk:[10,-20,30,-78],talkL:[30,-78,10,-20],explain:[10,-18,33,-112],explainL:[33,-112,10,-18],point:[9,-14,80,6],pointL:[80,6,9,-14],wave:[9,-14,128,34],phone:[10,-18,22,-128],think:[24,-84,13,-150],
  welcome:[42,30,42,30],worry:[112,128,112,128],hips:[42,-94,42,-94],carry:[20,-37,20,-37],cheer:[150,14,150,14]};
 window.human=function(id,x,y,h=780,o={}){
  const fem=/salwar|sari/.test(o.outfit||''),skin=o.skin||'#b57d54',top=o.top||(fem?'#c2336b':'#3b82b8'),bot=o.bottom||(fem?top:'#3a4252'),out=o.outfit||'shirt';
@@ -82,15 +83,18 @@ window.humanUpd=function(q,id,lt,t,o={}){
  A('X',`translate(${n(dx)} 0)`);A('R',`translate(${n(sway*5)} ${n(drop)})`);
  A('C',`rotate(${n(sway*.9+dir*2.2*wk)} 0 -400) scale(${n(1-.1*wk)} 1)`);A('Y',`translate(0 -400) scale(${n(1+br*.0045)} ${(1+br*.008).toFixed(4)}) translate(0 400)`);
  [-1,1].forEach((s,i)=>{A('T'+s,`rotate(${n(legA[i][0]-s*1.2*(1-wk)-sway*.35)})`);A('S'+s,`rotate(${n(legA[i][1])})`);A('B'+s,`translate(0 178) rotate(${n(-(legA[i][0]+legA[i][1])*.7)}) scale(${wk>.05?dir:s} 1)`)});
- const wv=w8('wave')*Math.sin(t*7.5)*17,tk=(w8('talk')+w8('welcome')*.5)*1,ge=Math.sin(t*2.3+sd)*7*tk+Math.sin(t*3.7+sd)*4*tk,ch=w8('cheer')*Math.sin(t*8)*5,sw=wk*Math.sin(ph)*13;
+ const wv=w8('wave')*Math.sin(t*7.5)*17,tk=w8('talk')+w8('talkL')+(w8('explain')+w8('explainL'))*.8+w8('welcome')*.5,ge=Math.sin(t*2.3+sd)*7*tk+Math.sin(t*3.7+sd)*4*tk,ch=w8('cheer')*Math.sin(t*8)*5,sw=wk*Math.sin(ph)*13;
  const arm=(s,u,f,x)=>{const live=Math.sin(t*1.3+sd+s)*2;A('U'+s,`rotate(${n(-s*(u+live+x.u)-x.sw)})`);A('F'+s,`rotate(${n(-s*(f+live*1.4+x.f)-Math.abs(x.sw)*.5*dir)})`)};
  const a0=q(id+'_u1');if(a0&&!a0.dataset.x)a0.dataset.x=(/translate\(([\d.]+)/.exec(a0.getAttribute('transform'))||[0,59])[1];
  arm(-1,uL,fL,{u:7*wk+ch-br*.4,f:-ge*.6,sw:dir*sw*(uL<20?1:.2)});arm(1,uR,fR,{u:7*wk+ch-br*.4+ge*.3,f:wv+ge+w8('phone')*(Math.sin(t*4.2)*2.4+Math.sin(t*1.1)*3),sw:-dir*sw*(uR<20?1:.2)});
  const X=+a0?.dataset.x||59;[-1,1].forEach(s=>A('u'+s,`translate(${s*X} ${n(-613-br*2.6)})`));
- A('H',`translate(0 ${n(-br*2)}) rotate(${n(lk*4+Math.sin(t*.8+sd)*2.4-m*Math.min(0,m)*-6+w8('think')*5)})`);A('L',`translate(${n(lk*9)} ${n(m<0?-m*3:0)})`);
+ const nd=o.nod?(1-(o.say?track(o.say,v=>[+v],.3)[0]:0))*Math.max(0,Math.sin(t*1.9+sd))**6*Math.abs(Math.sin(t*6.3)):0;
+ A('H',`translate(0 ${n(-br*2+nd*7)}) rotate(${n(lk*4+nd*1.5+Math.sin(t*.8+sd)*2.4-m*Math.min(0,m)*-6+w8('think')*5)})`);A('L',`translate(${n(lk*9)} ${n(m<0?-m*3:0)})`);
  // blink: every 2.4-4.6 s, 0.16 s long, now and then twice
  let c=t+sd*.37,i=0,bl=0;while(c>0&&i<400){const g=2.4+((Math.sin((i+sd)*12.9898)*43758.5453)%1+1)%1*2.2;if(c<g){const d=v=>Math.max(0,1-Math.abs(v)/.08);bl=Math.max(d(c-.3),i%4===2?d(c-.62):0);break}c-=g;i++}
  [-1,1].forEach(s=>{A('e'+s,`scale(1 ${n(Math.max(.1,1-bl*.92-Math.max(0,m-.5)*.25))})`);A('i'+s,`translate(${n(lk*3.4)} ${n(w8('think')*-2.5+(w8('phone')>.5?2.6:0))})`);A('b'+s,`translate(0 ${n(-Math.max(0,m)*2.5+Math.min(0,m)*1.5)}) rotate(${n(s*(m<0?-m*15:-m*3))})`)});
- const mo=q(id+'_m');if(mo){const w=13+m*4,c1=-13-m*2.5,up=Math.max(0,m-.35)*15;mo.setAttribute('d',`M${n(-w)} ${n(c1)} Q0 ${n(c1+m*9)} ${n(w)} ${n(c1)} Q0 ${n(c1+m*9+up*1.4)} ${n(-w)} ${n(c1)}Z`)}
+ // speech: syllables of uneven length with a short breath between the phrases; the open mouth shows its dark inside
+ const mo=q(id+'_m');if(mo){const sp=o.say?track(o.say,v=>[+v],.22)[0]:Math.min(1,['talk','talkL','explain','explainL'].reduce((a,k)=>a+w8(k),0)),syl=Math.max(0,.45+.4*Math.sin(t*17.3+sd)+.35*Math.sin(t*10.7+sd*2)),op=sp*syl*ss((Math.sin(t*2.6+sd)+.82)*2.2);
+  const w=13+m*4-op*2.5,c1=-13-m*2.5-op*1.5,up=Math.max(0,m-.35)*15+op*15;mo.setAttribute('d',`M${n(-w)} ${n(c1)} Q0 ${n(c1+m*9)} ${n(w)} ${n(c1)} Q0 ${n(c1+m*9+up*1.4)} ${n(-w)} ${n(c1)}Z`)}
  const vis=(k,v)=>{const e=q(id+'_'+k);if(e)e.style.opacity=v};vis('ld',w8('carry'));vis('it',w8('phone')+(root.getAttribute('data-hold')==='paper'?w8('talk'):0)>.35?1:0)};
 })();

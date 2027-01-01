@@ -61,6 +61,13 @@ A run is not finished until `status` shows all five scheduled platforms in `post
   person in the wide shots. In `upd`: `closeUpd(q,'c1',lt,t,{tap:[[bt(1),450,120]]})`: cursor, thumb or pen is there and taps exactly on that word; let the
   tapped thing react (page opens, tick appears) 0.1 s later. On `phone` tap the right edge of a button, the thumb covers what is below it. One heading fits
   at y 190–280. Rule of thumb: what somebody reads, types, signs or holds = close-up; where somebody is or what happens there = `place()`.
+- **Talking shot (2 Jan 2027): 1–2 scenes of every video are waist up.** In 138–141 people stood small and whole above an empty floor, with closed mouths, even when
+  the voice told of a talk. When two people ask, offer, negotiate, agree or refuse, `apply.sh` gives `meet(kind,id,{…})`, first in `svg` instead of `place()` and `human()`:
+  `${meet('buyer','m1',{city:'europe',left:{…looks of human()},right:{…},lines:[['R','নতুন বাজার?'],['L','নিয়ম জটিল']],item:…})}` and in `upd`
+  `meetUpd(q,'m1',lt,t,{at:[bt(1),bt(2)],mood:{L:[[0,0],[bt(2),1]]}})`. Bubble i, mouth and hand of its speaker start at `at[i]`, the other one looks and nods. Only `left` or
+  `right` = one person, closer. At most 4 bubbles of ≤ 18 letters a line, only what the narration says, never a new fact or number. Own card instead of bubbles: y 330–600, with
+  `say:[[bt(1),'L']]`. `table:false` in hall, farm and port. `item` = the product on the table, about 220 px wide. All options: head of `tools/cinema/ze_talk.js`.
+  In wide shots the mouth now moves with the poses `talk` and `explain` (`talkL`, `explainL` = other hand); a card never covers a face (140: head of the customer).
 - People and products are big (a person at least 600 px tall, a product at least 350 px) and stand on the ground with a contact shadow.
 - **People come from the rig, not drawn by hand (28 Dec 2026).** `apply.sh` adds `human()` / `humanUpd()`: they breathe, blink, look and act.
   In `svg`: `${human('ar',300,1385,850,{outfit:'panjabi',top:'#efe6d2',vest:'#7a4a22',beard:1})}` (feet at x,y; height in px; the head ends at y − height,
