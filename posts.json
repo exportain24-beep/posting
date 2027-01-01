@@ -798,6 +798,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2027-01-01T10:25:48.221417+00:00"
+  },
+  "141-commercial-counsellor": {
+   "script": "141",
+   "slot": "2027-01-02T19:30:00+06:00",
+   "done": {
+    "youtube": "0_QL8oB--Rc",
+    "facebook": "1494134472248343",
+    "tiktok": "6b37a95a5871fb99d56c3428",
+    "linkedin": "6b37a95b85d68a419c355589",
+    "twitter": "6b37a95c5491fab3502696c7"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2027-01-01T13:24:20.967737+00:00"
   }
  }
 }
