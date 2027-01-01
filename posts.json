@@ -786,6 +786,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2026-12-31T10:32:18.397238+00:00"
+  },
+  "138-fair-roi-checklist": {
+   "script": "138",
+   "slot": "2027-01-02T09:30:00+06:00",
+   "done": {
+    "youtube": "Ua8lwqW7D7A",
+    "facebook": "2384948522074697",
+    "tiktok": "6b3702154ded4d9c91b33dbf",
+    "linkedin": "6b3702171ce30ac4b7c81988",
+    "twitter": "6b370218bb0f54f22d2e771f"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2027-01-01T01:30:26.030629+00:00"
   }
  }
 }
