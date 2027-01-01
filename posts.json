@@ -1,20 +1,5 @@
 {
  "posts": {
-  "083-18-markets": {
-   "script": "083",
-   "slot": "2026-11-02T12:30:00+06:00",
-   "done": {
-    "youtube": "lTTgSiiUBRA",
-    "facebook": "2400605300743381",
-    "tiktok": "6ae6b94721c807e9d59d38de",
-    "linkedin": "6ae6b949cf3a3112f3dabac6",
-    "twitter": "6ae6b94bf0984eef3346dba1",
-    "fb_photos": "765925453279031_122146187103042178"
-   },
-   "errors": {},
-   "mode": "live",
-   "updated": "2026-11-01T03:58:32.451674+00:00"
-  },
   "084-middle-east-market": {
    "script": "084",
    "slot": "2026-11-02T18:00:00+06:00",
@@ -814,6 +799,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2027-01-01T04:25:53.705055+00:00"
+  },
+  "140-export-consultant": {
+   "script": "140",
+   "slot": "2027-01-02T16:30:00+06:00",
+   "done": {
+    "youtube": "xsx2BycC5Zw",
+    "facebook": "988836214162116",
+    "tiktok": "6b377f7385d68a419c230e2e",
+    "linkedin": "6b377f747dc5efb27328c1c2",
+    "twitter": "6b377f751ce30ac4b7f5e028"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2027-01-01T10:25:48.221417+00:00"
   }
  }
 }
