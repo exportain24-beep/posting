@@ -800,6 +800,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2027-01-01T01:30:26.030629+00:00"
+  },
+  "139-direct-visit-proposal": {
+   "script": "139",
+   "slot": "2027-01-02T12:30:00+06:00",
+   "done": {
+    "youtube": "2mqX28aoPIc",
+    "facebook": "29616985724630847",
+    "tiktok": "6b372b5157624d7ef78d7328",
+    "linkedin": "6b372b527dc5efb27308a1be",
+    "twitter": "6b372b5485d68a419c03a137"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2027-01-01T04:25:53.705055+00:00"
   }
  }
 }
