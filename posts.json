@@ -852,6 +852,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2027-01-02T10:34:09.829884+00:00"
+  },
+  "147-fake-lc-fake-bank": {
+   "script": "147",
+   "slot": "2027-01-03T17:30:00+06:00",
+   "done": {
+    "youtube": "eOXO1_hV2Ks",
+    "facebook": "1192686249806008",
+    "tiktok": "6b38fba15871fb99d5022f4f",
+    "linkedin": "6b38fba285d68a419cccd4e8",
+    "twitter": "6b38fba36f411e80c7121c48"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2027-01-02T13:27:57.576537+00:00"
   }
  }
 }
