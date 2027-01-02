@@ -1,0 +1,12 @@
+{
+ "takes": {
+  "00_hook": "32a4d1bf9e7b7e3b",
+  "01_story": "0cf730885a55b9c0",
+  "02_intro": "c81f7ed7b1a79e11",
+  "03_demand": "91ab5cec9503ada6",
+  "04_offer": "59b6d745de4d356c",
+  "05_result": "7cb3aebb4f945846",
+  "06_end": "efb652ab8d401d7b"
+ },
+ "updated": "2026-12-29T10:14:48.031250+00:00"
+}

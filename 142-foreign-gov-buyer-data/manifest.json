@@ -1,0 +1,11 @@
+{
+ "takes": {
+  "00_hook": "22e12c30320f75e7",
+  "01_story": "97e56352f3b36e51",
+  "02_tender": "6d438cc236eb860a",
+  "03_mission": "d5cea27c0061e5bc",
+  "04_free": "d76e398f02a034d2",
+  "05_search": "bd656e5d94a1ecda"
+ },
+ "updated": "2027-01-01T22:15:28.604949+00:00"
+}

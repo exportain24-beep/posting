@@ -1,0 +1,11 @@
+{
+ "takes": {
+  "00_hook": "0bb04354d5c5f240",
+  "01_offer": "1b855d6fc226498a",
+  "02_risk": "6c525d32efeffb32",
+  "03_pay": "b6f683f7f1fee98b",
+  "04_deliver": "d79a4af3548dc8b0",
+  "05_repeat": "785d40f4caa1ed18"
+ },
+ "updated": "2026-12-31T01:14:18.386535+00:00"
+}

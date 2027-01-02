@@ -1,0 +1,12 @@
+{
+ "takes": {
+  "00_hook": "42ee5b742c21a6d9",
+  "01_story": "5b99e0604589a52b",
+  "02_fairs": "4e5d7e254ec9b065",
+  "03_subsidy": "1a1902a3bb922366",
+  "04_brazil": "6e960bdcc21c7052",
+  "05_track": "c5e97333a9840b35",
+  "06_apply": "c0e7fa513cbdbdb9"
+ },
+ "updated": "2026-12-31T07:20:35.508936+00:00"
+}

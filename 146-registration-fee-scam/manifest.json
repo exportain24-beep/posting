@@ -1,0 +1,11 @@
+{
+ "takes": {
+  "00_hook": "1c6dc6d2381befe7",
+  "01_fees": "26f5d4dff09af022",
+  "02_real": "0d4c3edc00e15d50",
+  "03_steps": "3ca5741f2a2b1940",
+  "04_stop": "2205622660d10e00",
+  "05_report": "9c33dbfbc6baca4e"
+ },
+ "updated": "2027-01-02T10:22:33.822055+00:00"
+}

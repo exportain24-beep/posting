@@ -1,0 +1,11 @@
+{
+ "takes": {
+  "00_hook": "9e67ddd7bc32396d",
+  "01_keyword": "db421e11a675aa8a",
+  "02_landing": "cf730cde0c49d5e2",
+  "03_country": "bbed36a4676cd9bb",
+  "04_budget": "15d7f92ca4474ac9",
+  "05_track": "8d9af3644c11e75f"
+ },
+ "updated": "2026-12-27T07:15:07.520607+00:00"
+}

@@ -1,0 +1,12 @@
+{
+ "takes": {
+  "00_hook": "25297ae8c13d9151",
+  "01_story": "30e0361bbfedbed7",
+  "02_date": "f74b9d7298d1e00c",
+  "03_visitors": "cad1abde678c89f7",
+  "04_enclave": "d37b52f2a113581a",
+  "05_visit": "388a38cf69f6bea2",
+  "06_apply": "d49d59064fab422d"
+ },
+ "updated": "2026-12-31T10:14:02.869826+00:00"
+}

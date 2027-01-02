@@ -1,0 +1,11 @@
+{
+ "takes": {
+  "00_hook": "0a8754e4c28c36a4",
+  "01_account": "0f0b3b1e07164b61",
+  "02_listing": "e388c235028a43b9",
+  "03_rfq": "aabf248c4fe33a55",
+  "04_member": "f4f8ac2fe47652c2",
+  "05_reply": "be14c0e497fc0b9b"
+ },
+ "updated": "2026-12-27T13:15:38.257181+00:00"
+}
