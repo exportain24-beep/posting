@@ -840,6 +840,20 @@
    "errors": {},
    "mode": "live",
    "updated": "2027-01-02T01:26:14.735574+00:00"
+  },
+  "144-buyer-verify": {
+   "script": "144",
+   "slot": "2027-01-03T11:30:00+06:00",
+   "done": {
+    "youtube": "JF4PiV5YQMY",
+    "facebook": "2160453344594644",
+    "tiktok": "6b387cc4392b2fb2d3132596",
+    "linkedin": "6b387cc557624d7ef7209adb",
+    "twitter": "6b387cc65491fab350846aab"
+   },
+   "errors": {},
+   "mode": "live",
+   "updated": "2027-01-02T04:26:33.767316+00:00"
   }
  }
 }
